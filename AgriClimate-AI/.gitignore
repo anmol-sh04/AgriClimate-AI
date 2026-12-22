@@ -1,0 +1,95 @@
+
+# =====================================
+# Environment Variables and Secrets
+# =====================================
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# =====================================
+# Dependencies
+# =====================================
+node_modules/
+**/node_modules/
+
+# =====================================
+# Build Outputs
+# =====================================
+dist/
+build/
+coverage/
+.next/
+out/
+
+# =====================================
+# Logs
+# =====================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =====================================
+# Runtime and Temporary Files
+# =====================================
+tmp/
+temp/
+*.pid
+*.seed
+*.pid.lock
+
+# =====================================
+# Python (if legacy AI service exists)
+# =====================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+ENV/
+
+# =====================================
+# Database and Local Data
+# =====================================
+*.sqlite
+*.sqlite3
+*.db
+mongodb-data/
+data/db/
+
+# =====================================
+# IDE and Editor
+# =====================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================================
+# Operating System
+# =====================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================================
+# Docker Overrides
+# =====================================
+docker-compose.override.yml
+
+# =====================================
+# Testing and Reports
+# =====================================
+.nyc_output/
+playwright-report/
+test-results/
+
+# =====================================
+# Miscellaneous
+# =====================================
+*.bak
+*.tmp
+*.old
